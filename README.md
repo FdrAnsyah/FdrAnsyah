@@ -135,11 +135,11 @@
 ## 📡 Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [sonorahq/sonora](https://github.com/sonorahq/sonora)<br>
-2. ⭐ Starred [vulhub/vulhub](https://github.com/vulhub/vulhub)<br>
-3. ⭐ Starred [fyzugx/DEsk](https://github.com/fyzugx/DEsk)<br>
-4. ⭐ Starred [herdrdev/herdr](https://github.com/herdrdev/herdr)<br>
-5. ⭐ Starred [ariafatah0711/cisco_aria](https://github.com/ariafatah0711/cisco_aria)<br>
+1. ⭐ Starred [beenuar/AiSOC](https://github.com/beenuar/AiSOC)<br>
+2. ⭐ Starred [leonjza/sshhole-lab](https://github.com/leonjza/sshhole-lab)<br>
+3. ⭐ Starred [sonorahq/sonora](https://github.com/sonorahq/sonora)<br>
+4. ⭐ Starred [vulhub/vulhub](https://github.com/vulhub/vulhub)<br>
+5. ⭐ Starred [fyzugx/DEsk](https://github.com/fyzugx/DEsk)<br>
 <!--RECENT_ACTIVITY:end-->
 
 
