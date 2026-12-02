@@ -135,11 +135,11 @@
 ## 📡 Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [beenuar/AiSOC](https://github.com/beenuar/AiSOC)<br>
-2. ⭐ Starred [leonjza/sshhole-lab](https://github.com/leonjza/sshhole-lab)<br>
-3. ⭐ Starred [sonorahq/sonora](https://github.com/sonorahq/sonora)<br>
-4. ⭐ Starred [vulhub/vulhub](https://github.com/vulhub/vulhub)<br>
-5. ⭐ Starred [fyzugx/DEsk](https://github.com/fyzugx/DEsk)<br>
+1. ⬆️ Pushed undefined commit(s) to [FdrAnsyah/Learn-SOC](https://github.com/FdrAnsyah/Learn-SOC)<br>
+2. ⭐ Starred [beenuar/AiSOC](https://github.com/beenuar/AiSOC)<br>
+3. ⭐ Starred [leonjza/sshhole-lab](https://github.com/leonjza/sshhole-lab)<br>
+4. ⭐ Starred [sonorahq/sonora](https://github.com/sonorahq/sonora)<br>
+5. ⭐ Starred [vulhub/vulhub](https://github.com/vulhub/vulhub)<br>
 <!--RECENT_ACTIVITY:end-->
 
 
