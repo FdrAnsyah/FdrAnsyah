@@ -139,7 +139,6 @@
 2. ⭐ Starred [beenuar/AiSOC](https://github.com/beenuar/AiSOC)<br>
 3. ⭐ Starred [leonjza/sshhole-lab](https://github.com/leonjza/sshhole-lab)<br>
 4. ⭐ Starred [sonorahq/sonora](https://github.com/sonorahq/sonora)<br>
-5. ⭐ Starred [vulhub/vulhub](https://github.com/vulhub/vulhub)<br>
 <!--RECENT_ACTIVITY:end-->
 
 
