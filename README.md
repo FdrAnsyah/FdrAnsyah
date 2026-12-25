@@ -138,7 +138,6 @@
 1. ⬆️ Pushed undefined commit(s) to [FdrAnsyah/Learn-SOC](https://github.com/FdrAnsyah/Learn-SOC)<br>
 2. ⭐ Starred [beenuar/AiSOC](https://github.com/beenuar/AiSOC)<br>
 3. ⭐ Starred [leonjza/sshhole-lab](https://github.com/leonjza/sshhole-lab)<br>
-4. ⭐ Starred [sonorahq/sonora](https://github.com/sonorahq/sonora)<br>
 <!--RECENT_ACTIVITY:end-->
 
 
