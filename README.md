@@ -135,7 +135,6 @@
 ## 📡 Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [FdrAnsyah/Learn-SOC](https://github.com/FdrAnsyah/Learn-SOC)<br>
 <!--RECENT_ACTIVITY:end-->
 
 
